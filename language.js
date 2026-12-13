@@ -52,7 +52,27 @@
             "Email": "E-mail",
             "Based in Nigeria.": "Basé au Nigeria.",
             "Hand-built with HTML, CSS and JavaScript.": "Réalisé avec HTML, CSS et JavaScript.",
-            "Language": "Langue"
+            "Language": "Langue",
+
+"Building thoughtful digital experiences, one application at a time.": "Créer des expériences numériques réfléchies, une application à la fois.",
+
+"I turn ideas into practical, intuitive apps and keep getting better at it. Follow the route to see what I've built, what I'm learning and where I'm headed.": "Je transforme des idées en applications pratiques et intuitives, tout en m'améliorant constamment. Suivez mon parcours pour découvrir ce que j'ai créé, ce que j'apprends et la direction que je prends.",
+
+"I'm a Flutter and Dart developer who learns by building. Every project is a new stretch of sea: something practical to solve, something new to understand, and a better way to do it than last time.": "Je suis développeur Flutter et Dart, et j'apprends en créant. Chaque projet est une nouvelle traversée : un problème concret à résoudre, quelque chose de nouveau à comprendre et une meilleure façon de faire qu'auparavant.",
+
+"I'm also studying for a B.Tech in Biochemistry at Abubakar Tafawa Balewa University (ATBU), Bauchi, while software development remains my main focus.": "Je poursuis également des études en biochimie à l'Université Abubakar Tafawa Balewa (ATBU), à Bauchi, tandis que le développement logiciel reste ma priorité.",
+
+"My interests are mobile development, backend integration and application architecture, and I care most about products that solve real problems.": "Mes centres d'intérêt sont le développement mobile, l'intégration backend et l'architecture des applications. Je m'intéresse surtout aux produits qui résolvent de vrais problèmes.",
+
+"Each project is a different stretch of the journey. The status labels show where each one really stands.": "Chaque projet représente une étape différente de mon parcours. Les indicateurs de statut montrent où en est réellement chacun d'eux.",
+
+"A modern e-commerce platform for a gadget store, designed to make browsing and purchasing phones, laptops, and accessories straightforward.": "Une plateforme e-commerce moderne pour un magasin de gadgets, conçue pour faciliter la consultation et l'achat de téléphones, d'ordinateurs portables et d'accessoires.",
+
+"An emotional-wellbeing-first pregnancy companion designed to help expectant mothers feel informed, supported, and more confident throughout pregnancy.": "Un compagnon de grossesse axé sur le bien-être émotionnel, conçu pour aider les futures mamans à se sentir informées, accompagnées et plus confiantes tout au long de leur grossesse.",
+
+"A food delivery platform designed to connect customers, restaurants, and delivery riders through an integrated application ecosystem.": "Une plateforme de livraison de repas conçue pour connecter les clients, les restaurants et les livreurs au sein d'un écosystème d'applications intégré.",
+
+"An educational application designed to help students access useful academic resources and improve their learning experience.": "Une application éducative conçue pour aider les étudiants à accéder à des ressources académiques utiles et à améliorer leur expérience d'apprentissage."
         },
 
         es: {
@@ -101,7 +121,26 @@
             "Email": "Correo electrónico",
             "Based in Nigeria.": "Con sede en Nigeria.",
             "Hand-built with HTML, CSS and JavaScript.": "Creado con HTML, CSS y JavaScript.",
-            "Language": "Idioma"
+            "Language": "Idioma",
+"Building thoughtful digital experiences, one application at a time.": "Creando experiencias digitales bien pensadas, una aplicación a la vez.",
+
+"I turn ideas into practical, intuitive apps and keep getting better at it. Follow the route to see what I've built, what I'm learning and where I'm headed.": "Transformo ideas en aplicaciones prácticas e intuitivas, y sigo mejorando en el proceso. Sigue mi recorrido para descubrir lo que he construido, lo que estoy aprendiendo y hacia dónde me dirijo.",
+
+"I'm a Flutter and Dart developer who learns by building. Every project is a new stretch of sea: something practical to solve, something new to understand, and a better way to do it than last time.": "Soy desarrollador de Flutter y Dart, y aprendo creando. Cada proyecto es una nueva travesía: un problema práctico que resolver, algo nuevo que comprender y una forma mejor de hacerlo que la vez anterior.",
+
+"I'm also studying for a B.Tech in Biochemistry at Abubakar Tafawa Balewa University (ATBU), Bauchi, while software development remains my main focus.": "También estoy cursando una carrera en Bioquímica en la Universidad Abubakar Tafawa Balewa (ATBU), en Bauchi, mientras que el desarrollo de software sigue siendo mi principal enfoque.",
+
+"My interests are mobile development, backend integration and application architecture, and I care most about products that solve real problems.": "Mis intereses incluyen el desarrollo móvil, la integración del backend y la arquitectura de aplicaciones. Me interesan especialmente los productos que resuelven problemas reales.",
+
+"Each project is a different stretch of the journey. The status labels show where each one really stands.": "Cada proyecto representa una etapa diferente del recorrido. Las etiquetas de estado muestran la situación real de cada uno.",
+
+"A modern e-commerce platform for a gadget store, designed to make browsing and purchasing phones, laptops, and accessories straightforward.": "Una plataforma de comercio electrónico moderna para una tienda de dispositivos tecnológicos, diseñada para facilitar la búsqueda y compra de teléfonos, portátiles y accesorios.",
+
+"An emotional-wellbeing-first pregnancy companion designed to help expectant mothers feel informed, supported, and more confident throughout pregnancy.": "Un compañero de embarazo centrado en el bienestar emocional, diseñado para ayudar a las futuras madres a sentirse informadas, acompañadas y más seguras durante todo el embarazo.",
+
+"A food delivery platform designed to connect customers, restaurants, and delivery riders through an integrated application ecosystem.": "Una plataforma de entrega de comida diseñada para conectar a clientes, restaurantes y repartidores mediante un ecosistema integrado de aplicaciones.",
+
+"An educational application designed to help students access useful academic resources and improve their learning experience.": "Una aplicación educativa diseñada para ayudar a los estudiantes a acceder a recursos académicos útiles y mejorar su experiencia de aprendizaje."
         }
     };
 
