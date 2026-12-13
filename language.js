@@ -399,9 +399,25 @@
         let replacement = original;
 
         if (currentLanguage !== "en") {
-            const translated = getTranslation(trimmed, currentLanguage);
+            const dictionary = translations[currentLanguage] || {};
 
-            if (translated !== null) {
+            // Exact match first
+            let translated = dictionary[trimmed];
+
+            // Flexible whitespace matching
+            if (!translated) {
+                const normalized = trimmed.replace(/\s+/g, " ");
+
+                const matchingKey = Object.keys(dictionary).find(
+                    key => key.replace(/\s+/g, " ") === normalized
+                );
+
+                if (matchingKey) {
+                    translated = dictionary[matchingKey];
+                }
+            }
+
+            if (translated) {
                 const leading = original.match(/^\s*/)[0];
                 const trailing = original.match(/\s*$/)[0];
 
