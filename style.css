@@ -591,9 +591,9 @@ dialog h2 {
 /* Ship remains a separate foreground image */
 .h-ship {
   position: absolute;
-  right: 8vw;
-  bottom: 9vh;
-  width: min(42vw, 340px);
+  right: 5vw;
+  bottom: 7vh;
+  width: min(100vw, 1000px);
   z-index: 2;
   animation: bob 5s ease-in-out infinite;
 }
@@ -942,9 +942,9 @@ dialog h2 {
   }
 
   .h-ship {
-    right: 12vw;
-    bottom: 10vh;
-    width: min(34vw, 420px)
+    right: -10vw;
+    bottom: 8vh;
+    width: min(80vw, 1000px)
   }
 
   .cue {

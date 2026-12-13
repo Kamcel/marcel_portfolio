@@ -4,10 +4,10 @@
 // Links. Empty string = shown as a dashed "link to be added" placeholder.
 const LINKS = {
   linkedin: 'https://www.linkedin.com/in/kamji-edmond-dev/',
-  github: '',                       // e.g. 'https://github.com/your-username'
-  email: '',                        // e.g. 'you@example.com' (mailto: is added for you)
+  github: 'https://github.com/kamcel',                       // e.g. 'https://github.com/your-username'
+  email: 'edmondmarcellinuskamji@gmail.com',                        // e.g. 'you@example.com' (mailto: is added for you)
   'melisco-demo': 'https://melisco-store.pages.dev',
-  'melisco-code': '',
+  'melisco-code': 'https://melisco-store.pages.dev',
   'bloom-code': '',
   'foodie-code': ''
 };
@@ -117,7 +117,7 @@ function frame() {
   stars.style.transform = `translate3d(0,${-p * vh * .1}px,0)`;
 }
 
-let ticking = fasle;
+let ticking = false;
 addEventListener('scroll', () => {
   if (!ticking) { ticking = true; requestAnimationFrame(() => { frame(); ticking = false; }); }
 }, { passive: true });
