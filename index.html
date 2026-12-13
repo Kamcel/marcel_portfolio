@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#040a1a">
+<title>Edmond Marcellinus Kamji | Flutter &amp; Dart Developer</title>
+<meta name="description" content="Edmond Marcellinus Kamji is a Flutter and Dart developer building practical, user-focused apps. Follow the journey through projects, skills and contact.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Edmond Marcellinus Kamji | Flutter &amp; Dart Developer">
+<meta property="og:description" content="The Grand Line: a developer's journey through projects, skills and ideas.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23061026'/%3E%3Cpath d='M16 4l3 9 9 3-9 3-3 9-3-9-9-3 9-3z' fill='%23e9b44c'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- CSS/SVG fallbacks, reused by every art slot until a generated image is switched on in script.js -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="ship" viewBox="0 0 200 190"><rect x="98" y="20" width="5" height="112" fill="#2a1d12"/><path d="M104 28Q165 60 160 108Q130 98 104 100Z" fill="#dfe9ff"/><path d="M97 36Q45 62 50 100Q75 94 97 96Z" fill="#b9c9e8"/><path d="M132 62l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#e0414f"/><path d="M101 20V4l30 8z" fill="#e9b44c"/><path d="M20 130H180Q165 165 130 168H70Q35 165 20 130Z" fill="#3a2a1e"/><path d="M22 134H178" stroke="#e9b44c" stroke-width="3"/></symbol>
+  <symbol id="isle" viewBox="0 0 240 150"><path d="M0 150Q30 112 78 108 100 54 140 66 170 30 190 80 222 92 240 150Z" fill="currentColor"/><path d="M0 150Q30 128 80 126 130 120 170 124 215 118 240 150Z" fill="#000" opacity=".28"/><path d="M62 112l9-26 9 26zM150 80l8-22 8 22z" fill="#04101f" opacity=".55"/></symbol>
+  <symbol id="compass" viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="none" stroke="#e9b44c" stroke-width="4"/><path d="M50 12l8 30 30 8-30 8-8 30-8-30-30-8 30-8z" fill="#e9b44c"/></symbol>
+  <symbol id="chest" viewBox="0 0 160 110"><rect x="10" y="50" width="140" height="55" rx="6" fill="#5a3a1e"/><path d="M10 52Q10 14 80 14T150 52Z" fill="#6b4626"/><rect x="10" y="46" width="140" height="10" fill="#e9b44c"/><rect x="72" y="44" width="16" height="22" rx="3" fill="#e9b44c"/></symbol>
+</defs></svg>
+
+<!-- Fixed world: moved by script.js from scroll progress -->
+<div class="scene" id="scene" aria-hidden="true">
+  <div class="stars" id="stars"></div>
+  <div class="art clouds" data-asset="clouds" data-w="2400" data-h="500"><div class="fb"><i></i><i></i><i></i></div></div>
+  <div class="sunset" id="sunset"></div>
+  <div class="wave w1" data-d="18"><svg viewBox="0 0 2400 120" preserveAspectRatio="none"><path d="M0 60Q150 20 300 60T600 60T900 60T1200 60T1500 60T1800 60T2100 60T2400 60V120H0Z"/></svg></div>
+  <div class="wave w2" data-d="40"><svg viewBox="0 0 2400 120" preserveAspectRatio="none"><path d="M0 60Q150 20 300 60T600 60T900 60T1200 60T1500 60T1800 60T2100 60T2400 60V120H0Z"/></svg></div>
+  <div class="wave w3" data-d="70"><svg viewBox="0 0 2400 120" preserveAspectRatio="none"><path d="M0 60Q150 20 300 60T600 60T900 60T1200 60T1500 60T1800 60T2100 60T2400 60V120H0Z"/></svg></div>
+</div>
+
+<!-- Desktop route rail: the markers are real links; script.js places them by where each section sits in the scroll -->
+<nav class="route" aria-label="Journey route">
+  <div class="track"></div><div class="trail" id="trail"></div>
+  <a class="stop-dot" href="#top" data-stop="top"><span>The Beginning</span></a>
+  <a class="stop-dot" href="#story" data-stop="story"><span>My Story</span></a>
+  <a class="stop-dot" href="#projects" data-stop="projects"><span>The Islands</span></a>
+  <a class="stop-dot" href="#equipment" data-stop="equipment"><span>My Equipment</span></a>
+  <a class="stop-dot" href="#contact" data-stop="contact"><span>Final Destination</span></a>
+  <div class="marker" id="marker"></div>
+  <div class="rail-foot"><span id="pct" aria-hidden="true">0% travelled</span><button class="js-chart" type="button">Sea chart</button></div>
+</nav>
+
+<!-- Mobile dock: current destination, progress, and the sea chart -->
+<div class="dock">
+  <div class="dock-bar" aria-hidden="true"><div id="dockFill"></div></div>
+  <span id="dockName" aria-hidden="true">The Beginning</span>
+  <button class="js-chart" type="button">Sea chart</button>
+</div>
+
+<dialog id="chart" aria-labelledby="chartTitle">
+  <h2 id="chartTitle">Sea chart</h2>
+  <p>Choose a destination to sail to.</p>
+  <ol class="chart-list">
+    <li><a href="#top" data-stop="top"><strong>The Beginning</strong><span>Who I am</span></a></li>
+    <li><a href="#story" data-stop="story"><strong>My Story</strong><span>Background and interests</span></a></li>
+    <li><a href="#projects" data-stop="projects"><strong>The Islands</strong><span>Projects</span></a></li>
+    <li><a href="#equipment" data-stop="equipment"><strong>My Equipment</strong><span>Technical skills</span></a></li>
+    <li><a href="#contact" data-stop="contact"><strong>The Final Destination</strong><span>Contact</span></a></li>
+  </ol>
+  <button class="btn ghost" id="chartClose" type="button">Close chart</button>
+</dialog>
+
+<header class="hero" id="top" data-dest data-name="The Beginning">
+  <div class="wrap">
+    <h1><span class="ln" style="--i:0">Edmond</span><span class="ln" style="--i:1">Marcellinus</span><span class="ln" style="--i:2">Kamji</span></h1>
+    <p class="role ln" style="--i:3">Flutter &amp; Dart Developer</p>
+    <p class="tag ln" style="--i:4">&ldquo;Building thoughtful digital experiences, one application at a time.&rdquo;</p>
+    <p class="intro ln" style="--i:5">I turn ideas into practical, intuitive apps and keep getting better at it. Follow the route to see what I've built, what I'm learning and where I'm headed.</p>
+    <p class="cta ln" style="--i:6"><a class="btn gold" href="#story">Explore my journey</a><a class="btn ghost" href="#projects">View my projects</a></p>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <div class="art h-island" data-asset="hero-island" data-w="1600" data-h="900" data-eager="1"><svg class="fb" viewBox="0 0 240 150"><use href="#isle"/></svg></div>
+    <div class="art h-ship" data-asset="hero-ship" data-w="1000" data-h="1000" data-eager="1"><svg class="fb" viewBox="0 0 200 190"><use href="#ship"/></svg></div>
+  </div>
+  <a class="cue" href="#story"><span></span>Scroll to set sail</a>
+</header>
+
+<main id="main">
+  <section id="story" class="sec" data-dest data-name="My Story">
+    <div class="wrap">
+      <div class="panel reveal">
+        <div class="art j-art" data-asset="map-journal" data-w="1200" data-h="900"><svg class="fb" viewBox="0 0 100 100"><use href="#compass"/></svg></div>
+        <h2>My story</h2>
+        <p>I'm a Flutter and Dart developer who learns by building. Every project is a new stretch of sea: something practical to solve, something new to understand, and a better way to do it than last time.</p>
+        <p>I'm also studying for a B.Tech in Biochemistry at Abubakar Tafawa Balewa University (ATBU), Bauchi, while software development remains my main focus.</p>
+        <p>My interests are mobile development, backend integration and application architecture, and I care most about products that solve real problems.</p>
+        <ul class="chips"><li>Mobile development</li><li>Backend integration</li><li>Software architecture</li><li>Practical problem solving</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="sec" data-dest data-name="The Islands">
+    <div class="wrap">
+      <h2 class="reveal">The islands</h2>
+      <p class="lead reveal">Each project is a different stretch of the journey. The status labels show where each one really stands.</p>
+
+      <article class="island reveal" style="--ac:#4aa3ff">
+        <div class="island-head">
+          <div>
+            <h3>Melisco Gadgets</h3>
+            <p class="cat"><span class="status live">Live</span> E-commerce website for a gadget store</p>
+          </div>
+          <div class="art" data-asset="island-melisco" data-w="1000" data-h="800"><svg class="fb" viewBox="0 0 240 150"><use href="#isle"/></svg></div>
+        </div>
+        <p>A modern e-commerce platform for a gadget store, designed to make browsing and purchasing phones, laptops, and accessories straightforward.</p>
+        <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Supabase</li><li>GitHub</li><li>Cloudflare Pages</li></ul>
+        <div class="shots" tabindex="0" role="group" aria-label="Melisco Gadgets screenshots">
+          <img src="assets/screenshots/melisco-home.webp" width="405" height="900" loading="lazy" alt="Melisco Gadgets homepage with the headline Authentic tech, Guaranteed quality">
+          <img src="assets/screenshots/melisco-featured.webp" width="405" height="900" loading="lazy" alt="Featured gadgets listing with two phones, prices and add-to-cart buttons">
+          <img src="assets/screenshots/melisco-footer.webp" width="405" height="900" loading="lazy" alt="Store footer with categories, store links and contact details">
+        </div>
+        <p class="links"><a class="btn gold" data-link="melisco-demo">Live demo</a><a class="btn ghost" data-link="melisco-code">Source code</a></p>
+      </article>
+
+      <article class="island reveal" style="--ac:#ff9fc0">
+        <div class="island-head">
+          <div>
+            <h3>Bloom</h3>
+            <p class="cat"><span class="status dev">In development</span> Flutter mobile application</p>
+          </div>
+          <div class="art" data-asset="island-bloom" data-w="1000" data-h="800"><svg class="fb" viewBox="0 0 240 150"><use href="#isle"/></svg></div>
+        </div>
+        <p>An emotional-wellbeing-first pregnancy companion designed to help expectant mothers feel informed, supported, and more confident throughout pregnancy.</p>
+        <ul class="chips"><li>Flutter</li><li>Dart</li><li>Riverpod</li><li>Drift</li><li>Dio</li></ul>
+        <div class="shots" tabindex="0" role="group" aria-label="Bloom screenshots">
+          <img src="assets/screenshots/bloom-home.webp" width="405" height="900" loading="lazy" alt="Bloom home screen with pregnancy week summary, mood check-in and support cards">
+          <img src="assets/screenshots/bloom-pregnancy.webp" width="405" height="900" loading="lazy" alt="My Pregnancy screen with a week selector and weekly baby development">
+          <img src="assets/screenshots/bloom-safety-circle.webp" width="405" height="900" loading="lazy" alt="Safety Circle screen listing people to turn to, with add partner and add doctor actions">
+        </div>
+        <p class="links"><a class="btn ghost" data-link="bloom-code">Source code</a></p>
+      </article>
+
+      <article class="island reveal" style="--ac:#ffb347">
+        <div class="island-head">
+          <div>
+            <h3>Foodie</h3>
+            <p class="cat"><span class="status dev">In development</span> Food delivery platform</p>
+          </div>
+          <div class="art" data-asset="island-foodie" data-w="1000" data-h="800"><svg class="fb" viewBox="0 0 240 150"><use href="#isle"/></svg></div>
+        </div>
+        <p>A food delivery platform designed to connect customers, restaurants, and delivery riders through an integrated application ecosystem.</p>
+        <ul class="chips"><li>Flutter</li><li>Dart</li><li>Riverpod</li><li>Hive</li><li>Supabase</li></ul>
+        <div class="shots" tabindex="0" role="group" aria-label="Foodie screenshots">
+          <img src="assets/screenshots/foodie-onboarding.webp" width="412" height="900" loading="lazy" alt="Foodie onboarding screen with a delivery rider illustration">
+          <img src="assets/screenshots/foodie-restaurant.webp" width="434" height="900" loading="lazy" alt="Restaurant page with ratings, delivery details and a menu">
+          <img src="assets/screenshots/foodie-reviews.webp" width="443" height="900" loading="lazy" alt="Restaurant reviews screen with a rating summary and review cards">
+        </div>
+        <p class="links"><a class="btn ghost" data-link="foodie-code">Source code</a></p>
+      </article>
+
+      <article class="island reveal" style="--ac:#7fd1c7">
+        <div class="island-head">
+          <div>
+            <h3>StudyLink Go</h3>
+            <p class="cat"><span class="status dev">Planned / in development</span> Educational application</p>
+          </div>
+          <div class="art" data-asset="island-studylink" data-w="1000" data-h="800"><svg class="fb" viewBox="0 0 240 150"><use href="#isle"/></svg></div>
+        </div>
+        <p>An educational application designed to help students access useful academic resources and improve their learning experience.</p>
+        <ul class="chips"><li>Flutter</li><li>Dart</li><li>Riverpod</li><li>GoRouter</li></ul>
+        <div class="shots empty"><p>Screenshots will appear once the interface is built.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="equipment" class="sec" data-dest data-name="My Equipment">
+    <div class="wrap">
+      <div class="head-row reveal">
+        <div><h2>My equipment</h2><p class="lead">The tools I sail with, grouped by what they do.</p></div>
+        <div class="art chest" data-asset="equipment-chest" data-w="1200" data-h="900"><svg class="fb" viewBox="0 0 160 110"><use href="#chest"/></svg></div>
+      </div>
+      <div class="groups">
+        <div class="group reveal"><h3>Languages</h3><p>The charts I read</p><ul class="chips"><li>Dart</li><li>JavaScript</li><li>HTML</li><li>CSS</li></ul></div>
+        <div class="group reveal"><h3>Mobile development</h3><p>The ship I sail</p><ul class="chips"><li>Flutter</li><li>Riverpod</li><li>REST API integration</li><li>Local storage</li><li>JSON serialization</li></ul></div>
+        <div class="group reveal"><h3>Backend and database</h3><p>What lies below the waterline</p><ul class="chips"><li>Supabase</li><li>PostgreSQL fundamentals</li><li>Hive</li><li>Drift</li></ul></div>
+        <div class="group reveal"><h3>Tools</h3><p>On my belt</p><ul class="chips"><li>VS Code</li><li>Git</li><li>GitHub</li><li>Cloudflare Pages</li></ul></div>
+        <div class="group exploring reveal"><h3>Currently exploring</h3><p>Uncharted waters</p><ul class="chips"><li>Software architecture</li><li>UI/UX design</li><li>Data structures and algorithms</li><li>Backend development</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="sec last" data-dest data-name="The Final Destination">
+    <div class="wrap">
+      <div class="panel final reveal">
+        <div class="art f-art" data-asset="final-island" data-w="1600" data-h="900"><svg class="fb" viewBox="0 0 240 150"><use href="#isle"/></svg></div>
+        <h2>Every journey begins with a conversation.</h2>
+        <p>Have a project, an opportunity or an interesting idea? Let's build something meaningful.</p>
+        <p class="links"><a class="btn gold" data-link="email">Email</a><a class="btn ghost" data-link="github">GitHub</a><a class="btn ghost" data-link="linkedin">LinkedIn</a></p>
+        <p class="fine">Based in Nigeria.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>&copy; <span id="year">2026</span> Edmond Marcellinus Kamji. Hand-built with HTML, CSS and JavaScript.</p>
+    <p class="links"><a data-link="linkedin">LinkedIn</a><a data-link="github">GitHub</a><a data-link="email">Email</a></p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
